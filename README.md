@@ -7,10 +7,11 @@ Building tools at the intersection of performing arts, AI, data science and huma
 ### Selected work
 
 **[Digital Theatre](https://theatre.heynancylab.com/)**  
-Step through a moon gate, take apart a rotating stage, or change seats in an immersive theatre. Three interpretations of *The Peony Pavilion* built with Three.js.
+[Source code](https://github.com/yuxuanjia/digital-theatre) · Step through a moon gate, take apart a rotating stage, or change seats in an immersive theatre. Three interpretations of *The Peony Pavilion* built with Three.js.
 
 **[FigureData](https://figuredata.heynancylab.com/)**  
-Recover data from published charts on iPhone, iPad and Mac. My research question is how to tell when a reconstructed curve can be trusted.
+[Reproducible experiment](https://github.com/yuxuanjia/figuredata-lab) · Recover data from published charts on iPhone, iPad and Mac. My research question is how to tell when a reconstructed curve can be trusted.
 
-**Creative Research Skills**  
-Four workflows for building 3D stages, planning silent product demos, auditing chart data and reviewing iOS releases.
+**[Creative Research Skills](https://github.com/yuxuanjia/creative-research-skills)**
+
+Seven workflows spanning rehearsal blocking, 3D stage design, chart data checks, peer review, product testing, release checks and silent demos.
