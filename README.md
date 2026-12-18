@@ -14,4 +14,4 @@ Building tools at the intersection of performing arts, AI, data science and huma
 
 **[Creative Research Skills](https://github.com/yuxuanjia/creative-research-skills)**
 
-Seven workflows spanning rehearsal blocking, 3D stage design, chart data checks, peer review, product testing, release checks and silent demos.
+13 Codex skills for creative technology, academic research and indie development. Each includes a guide and example prompts in English and Chinese.
