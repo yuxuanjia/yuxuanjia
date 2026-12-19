@@ -6,8 +6,11 @@ Building tools at the intersection of performing arts, AI, data science and huma
 
 ### Selected work
 
-**[Digital Theatre](https://theatre.heynancylab.com/)**  
-[Source code](https://github.com/yuxuanjia/digital-theatre) · Step through a moon gate, take apart a rotating stage, or change seats in an immersive theatre. Three interpretations of *The Peony Pavilion* built with Three.js.
+**[Digital Theatre · The Peony Pavilion](https://github.com/yuxuanjia/yuxuanjia/blob/main/theatre/README.md)**
+
+Three views of the same garden, from a proscenium framed by a moon gate to a revolving stage and an immersive auditorium.
+
+[![The Peony Pavilion · A view through the moon gate](https://raw.githubusercontent.com/yuxuanjia/yuxuanjia/main/theatre/stage-0.jpg)](https://github.com/yuxuanjia/yuxuanjia/blob/main/theatre/README.md)
 
 **[Indie App Lab](https://github.com/yuxuanjia/indie-app-lab)**
 
