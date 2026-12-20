@@ -21,4 +21,12 @@ Six product case studies for iPhone, iPad, Mac and Apple Watch. Each follows one
 
 **[Creative Research Skills](https://github.com/yuxuanjia/creative-research-skills)**
 
-13 Codex skills for creative technology, academic research and indie development. Each includes a guide and example prompts in English and Chinese.
+25 Codex skills for creative technology, academic research and indie development. Each includes a guide and example prompts in English and Chinese.
+
+### Developer tools
+
+| Project | What you can try |
+|---|---|
+| [SceneMetrics](https://github.com/yuxuanjia/scene-metrics) · TypeScript | Compare draw calls for 400 individual boxes and a single instanced mesh in WebGL. |
+| [DeckParse](https://github.com/yuxuanjia/deckparse) · Python | Extract a PowerPoint outline and check how hidden slides affect page numbering in a PDF. |
+| [ScriptAlign](https://github.com/yuxuanjia/scriptalign) · Python | Match bilingual dialogue to timestamps, including a repeated cue and an unscripted interruption. |
